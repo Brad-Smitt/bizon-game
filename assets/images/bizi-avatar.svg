@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tête de Bizi -->
+  <circle cx="32" cy="32" r="28" fill="#3b82f6" stroke="#1e40af" stroke-width="2"/>
+  
+  <!-- Yeux -->
+  <circle cx="24" cy="26" r="4" fill="white"/>
+  <circle cx="40" cy="26" r="4" fill="white"/>
+  <circle cx="24" cy="26" r="2" fill="#1e40af"/>
+  <circle cx="40" cy="26" r="2" fill="#1e40af"/>
+  
+  <!-- Sourire -->
+  <path d="M 20 36 Q 32 44 44 36" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Antennes -->
+  <line x1="28" y1="8" x2="28" y2="16" stroke="#1e40af" stroke-width="2"/>
+  <line x1="36" y1="8" x2="36" y2="16" stroke="#1e40af" stroke-width="2"/>
+  <circle cx="28" cy="6" r="2" fill="#f59e0b"/>
+  <circle cx="36" cy="6" r="2" fill="#f59e0b"/>
+</svg>
+

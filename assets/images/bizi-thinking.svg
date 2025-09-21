@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tête de Bizi en mode réflexion -->
+  <circle cx="32" cy="32" r="28" fill="#8b5cf6" stroke="#6b21a8" stroke-width="2"/>
+  
+  <!-- Yeux fermés (réflexion) -->
+  <path d="M 20 26 Q 24 30 28 26" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 36 26 Q 40 30 44 26" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Sourire pensif -->
+  <path d="M 22 36 Q 32 42 42 36" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Antennes -->
+  <line x1="28" y1="8" x2="28" y2="16" stroke="#6b21a8" stroke-width="2"/>
+  <line x1="36" y1="8" x2="36" y2="16" stroke="#6b21a8" stroke-width="2"/>
+  <circle cx="28" cy="6" r="2" fill="#f59e0b"/>
+  <circle cx="36" cy="6" r="2" fill="#f59e0b"/>
+  
+  <!-- Points de réflexion -->
+  <circle cx="48" cy="20" r="2" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="52" cy="24" r="1.5" fill="#f59e0b" opacity="0.6"/>
+  <circle cx="50" cy="28" r="1" fill="#f59e0b" opacity="0.4"/>
+</svg>
+
